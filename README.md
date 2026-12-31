@@ -13,7 +13,7 @@ I'm **Angie-Reyna Leddycia Saint-Vil**, based in Port-au-Prince, Haiti. I build 
 
 ### Things I build
 
-- **[Neuromiwa](https://neuromiwa.vercel.app)** ([code](https://github.com/Leddycia/neuromiwa)): my personal project and my way into neurotechnology, a 3D walk through the human brain and its mirror in the machine. *Miwa* means “mirror” in Haitian Creole.
+- **[Neuromiwa](https://neuromiwa.svarl.dev)** ([code](https://github.com/Leddycia/neuromiwa)): my personal project and my way into neurotechnology, a 3D walk through the human brain and its mirror in the machine. *Miwa* means “mirror” in Haitian Creole.
 - **[ARIS](https://svarl.dev/aris.html)**: a 3D robotic arm that lives in your browser and follows your pointer, made with a teammate for ESIH's robotics and AI club.
 - **[KOURANM](https://www.kouranm.com)**: a connected box and clear alerts, so solar batteries can say when they need help. I lead the software development.
 - **[Podcast_AI](https://github.com/Leddycia/Podcast_AI)**: Claude, GPT, Gemini and Grok walk into a podcast and argue. A fifth agent narrates the drama.
