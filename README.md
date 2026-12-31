@@ -7,6 +7,8 @@
 
 # Bonjou! Welcome inside my head.
 
+**English** · [Français](https://github.com/Leddycia/Leddycia/blob/main/README.fr.md)
+
 **How does virtual reality shape our perception of space?** My brain is looking into it, see above.
 
 I'm **Angie-Reyna Leddycia Saint-Vil**, based in Port-au-Prince, Haiti. I build software and interactive interfaces, study computer science at ESIH, and founded [SV DATCORE](https://svdatcore.com). Where I'm heading: computational neuroscience, neuroengineering and neuro‑XR.
